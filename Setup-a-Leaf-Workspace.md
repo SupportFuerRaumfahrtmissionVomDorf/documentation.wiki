@@ -17,3 +17,4 @@ Fetching remote legato-dev
 developer@ubuntu:~/leafWorkspace/mqttClient-for-Legato$ leaf setup RVD_WP76 -p swi-wp76_5.0.0
 
 ```
+Follow the advises on the screen and accept licenses and download etc.
