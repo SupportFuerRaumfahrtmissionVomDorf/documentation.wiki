@@ -2,4 +2,4 @@
 
 
 ## Content:
-- [Setup OS](OSSetup.md)
+- [Setup OS](OSSetup)
