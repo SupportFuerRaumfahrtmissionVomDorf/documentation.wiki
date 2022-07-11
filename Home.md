@@ -2,4 +2,4 @@
 
 
 ## Content:
-- [Setup OS](OSSetup)
+- [Operating System Setup](Operating System Setup)
