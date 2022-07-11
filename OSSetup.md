@@ -6,3 +6,12 @@
 
 3. install the updates
 
+4. remove unneeded software:
+```
+sudo apt-get remove --purge libreoffice*
+sudo apt-get clean
+sudo apt-get autoremove
+```
+5. Follow advises from here https://docs.legato.io/latest/confLeaf.html   (i named the workspace leafWorkspace instead myWorkspace)
+
+
