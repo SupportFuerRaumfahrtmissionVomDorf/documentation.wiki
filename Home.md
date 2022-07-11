@@ -3,5 +3,5 @@
 
 ## Content:
 - [Operating System Setup](Operating-System-Setup)
-- [Setup a Leaf Workspace] (Setup-a-Leaf-Workspace)
+- [Setup a Leaf Workspace](Setup-a-Leaf-Workspace)
 - [Setup git](Setup-git)
