@@ -1,1 +1,0 @@
-- [Setup OS](OSSetup.md)
