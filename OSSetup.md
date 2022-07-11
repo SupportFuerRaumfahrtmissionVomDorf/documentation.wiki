@@ -4,3 +4,5 @@
 
 2. install the OS on a VM or dedicated computer 20GB Disk minimum, 2048GByte RAM minimum. CPUs: as much you can share (this will be a build environment RAM and CPUs can help to speed up things)
 
+3. install the updates
+
