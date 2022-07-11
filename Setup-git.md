@@ -11,3 +11,13 @@ Hi someusername! You've successfully authenticated, but GitHub does not provide 
 git remote set-url origin git@github.com:SupportFuerRaumfahrtmissionVomDorf/mqttClient-for-Legato.git
 
 ```
+
+edit the personal ssh configuration to use the generated key for GitHub:
+```
+mcedit ~/.ssh/config
+Host github
+  HostName github.com
+  User git
+  IdentityFile /home/username/.ssh/github_ed25519
+  IdentitiesOnly yes
+```
