@@ -16,5 +16,15 @@ Fetching remote legato-dev
 └────────────────────────┴──────────────────────────────────────────────────────────┴────────────────────────────────┘
 developer@ubuntu:~/leafWorkspace/mqttClient-for-Legato$ leaf setup RVD_WP76 -p swi-wp76_5.0.0
 
+
 ```
 Follow the advises on the screen and accept licenses and download etc.
+
+finally start the leaf shell:
+
+```
+developer@ubuntu:~/leafWorkspace/mqttClient-for-Legato$ leaf shell
+	Leaf Shell /usr/bin/bash, (instead of /bin/bash,) started.
+
+(lsh:RVD_WP76)developer@ubuntu:~/leafWorkspace/mqttClient-for-Legato$ 
+```
